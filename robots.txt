@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://carfile-eg.pages.dev/sitemap.xml
